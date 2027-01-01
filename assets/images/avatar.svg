@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Sahil Thosar avatar illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="160" cy="122" r="54" fill="#f8fafc" opacity="0.95"/>
+  <path d="M68 276c14-56 54-84 92-84s78 28 92 84" fill="#f8fafc" opacity="0.95"/>
+  <text x="160" y="138" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800" fill="#1d4ed8">ST</text>
+  <rect x="92" y="256" width="136" height="30" rx="15" fill="#0f172a" opacity="0.88"/>
+  <text x="160" y="276" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Sahil Thosar</text>
+</svg>
